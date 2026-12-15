@@ -5,6 +5,10 @@
  */
 
 buildscript {
+    dependencies {
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:2.4.10"
+
+    }
     repositories {
         mavenCentral()
         google()
@@ -23,6 +27,13 @@ allprojects {
     repositories {
         mavenCentral()
         google()
+
+        maven {
+            url = "https://mymaven.bylazar.com/releases"
+        }
+        maven {
+            url = "https://repo.dairy.foundation/releases"
+        }
     }
 }
 
